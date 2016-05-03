@@ -1,0 +1,1 @@
+[OpenRAVE](http://openrave.org/) looks like a good platform for developing kinematics. 
