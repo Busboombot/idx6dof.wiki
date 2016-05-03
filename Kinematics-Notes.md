@@ -1,1 +1,1 @@
-[OpenRAVE](http://openrave.org/) looks like a good platform for developing kinematics. 
+[OpenRAVE](http://openrave.org/) looks like a good platform for developing kinematics. It uses the [IKFast](http://openrave.org/docs/0.8.2/openravepy/ikfast/) module to solve the inverse kinematics. 
