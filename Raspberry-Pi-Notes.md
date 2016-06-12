@@ -2,9 +2,10 @@ Installed Miniban https://minibianpi.wordpress.com/ Default user/pass is root/ra
 
 Upgrade:
 
+```bash
   apt-get update
   apt-get upgrade
-
+```
 
 Install raspi-config: apt-get install raspi-config. Then:
 
