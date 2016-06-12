@@ -15,6 +15,7 @@ Install raspi-config: apt-get install raspi-config. Then:
 
 Install SPI-dev from instructions at: http://tightdev.net/SpiDev_Doc.pdf
 
+```bash
   apt-get install python-dev
   
   mkdir /opt
@@ -23,6 +24,6 @@ Install SPI-dev from instructions at: http://tightdev.net/SpiDev_Doc.pdf
   https://github.com/doceme/py-spidev.git
   cd python-spi
   python setup.py install
-
+```
 
 
