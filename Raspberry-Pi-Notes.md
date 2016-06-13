@@ -26,4 +26,8 @@ Install SPI-dev from instructions at: http://tightdev.net/SpiDev_Doc.pdf
   python setup.py install
 ```
 
+Install RPi.GPIO
 
+```bash
+    sudo apt-get install python-rpi.gpio
+```
