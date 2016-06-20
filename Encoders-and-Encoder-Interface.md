@@ -8,4 +8,4 @@ Here is a sketch for [reading quadrature on the attiny85](https://thewanderingen
 
 And, another for [using i2C on the attiny](http://playground.arduino.cc/Code/USIi2c). 
 
-[A guide to programming the ATTiny. ](http://highlowtech.org/?p=1229)
+[A guide to programming the ATTiny. ](http://highlowtech.org/?p=1695)
