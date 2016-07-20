@@ -1,3 +1,12 @@
+
+# Low Level Programming
+
+How to map memory and access the peripherals directly. 
+
+http://www.pieter-jan.com/node/15
+
+# Install Miniban
+
 Installed Miniban https://minibianpi.wordpress.com/ Default user/pass is root/raspberry
 
 Upgrade:
