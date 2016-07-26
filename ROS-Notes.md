@@ -4,3 +4,7 @@ There is an ROS package [for linking to an Arduino.](http://wiki.ros.org/ros_ard
 This [ROS Tutorial on controlling an RC Servo](http://wiki.ros.org/rosserial_arduino/Tutorials/Servo%20Controller) is a good example of how to receive ROS messages on an Arduino.
 
 Coordintate Frame: Use http://wiki.ros.org/tf/Tutorials/Introduction%20to%20tf to keep track of the various frames. 
+
+There is a [Single Thread C version of ROS](https://github.com/ros-industrial/cros) that could be useful in restricted environment. 
+
+ROS Industrial is an extension of [ROS to industrial environments ](http://rosindustrial.org/), like robot arms. 
