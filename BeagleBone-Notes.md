@@ -9,3 +9,5 @@ Maybe we should just use MachineKit: http://www.machinekit.io/
 [Compilging C code for the PRU](https://www.embeddedrelated.com/showarticle/603.php)
 
 [The PRU Cape](http://www.ti.com/tool/prucape) is a PRU training tool. 
+
+[A List of PRU Projects](http://processors.wiki.ti.com/index.php/PRU_Projects)
