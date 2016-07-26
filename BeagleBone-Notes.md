@@ -7,3 +7,5 @@ Maybe we should just use MachineKit: http://www.machinekit.io/
 [Example code for using the PRU](https://www.embeddedrelated.com/showarticle/586.php)
 
 [Compilging C code for the PRU](https://www.embeddedrelated.com/showarticle/603.php)
+
+[The PRU Cape](http://www.ti.com/tool/prucape) is a PRU training tool. 
