@@ -5,3 +5,5 @@ There is [PRU Code for Steppers](http://git.mah.priv.at/gitweb?p=emc2-dev.git;a=
 Maybe we should just use MachineKit: http://www.machinekit.io/ 
 
 [Example code for using the PRU](https://www.embeddedrelated.com/showarticle/586.php)
+
+[Compilging C code for the PRU](https://www.embeddedrelated.com/showarticle/603.php)
