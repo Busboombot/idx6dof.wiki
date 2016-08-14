@@ -20,4 +20,5 @@ ROS Industrial is an extension of [ROS to industrial environments ](http://rosin
 * Install lsb-release
 * Install dphys-swapfile
 * Setup swap
+* Reset the package.xml file for the std_msg/diagnostic_msgs package from github ( cut-and-paste ) it was corrupted. 
 * Maybe other things. 
