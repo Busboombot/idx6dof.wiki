@@ -7,7 +7,7 @@ Coordintate Frame: Use http://wiki.ros.org/tf/Tutorials/Introduction%20to%20tf t
 
 There is a [Single Thread C version of ROS](https://github.com/ros-industrial/cros) that could be useful in restricted environment. 
 
-ROS Industrial is an extension of [ROS to industrial environments ](http://rosindustrial.org/), like robot arms. 
+ROS Industrial is an extension of [ROS to industrial environments ](http://rosindustrial.org/), like robot arms. See also the [ROS Industrial message specification](http://wiki.ros.org/Industrial/Industrial_Robot_Driver_Spec).
 
 [MoveIt!](http://moveit.ros.org/robots/) probably already has a model for a robot like ours. 
 
