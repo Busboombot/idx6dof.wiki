@@ -13,4 +13,4 @@ ROS Industrial is an extension of [ROS to industrial environments ](http://rosin
 
 # Installing on Raspberry Pi
 
-Use the instructions here: http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi
+[Use these instructions.](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
