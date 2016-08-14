@@ -10,3 +10,7 @@ There is a [Single Thread C version of ROS](https://github.com/ros-industrial/cr
 ROS Industrial is an extension of [ROS to industrial environments ](http://rosindustrial.org/), like robot arms. 
 
 [MoveIt!](http://moveit.ros.org/robots/) probably already has a model for a robot like ours. 
+
+# Installing on Raspberry Pi
+
+Use the instructions here: http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi
